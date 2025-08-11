@@ -1,0 +1,18 @@
+{
+    "radial_artery_damage_chance": 0.7,
+    "ulnar_artery_damage_chance": 0.3,
+    "anterior_interosseous_artery_damage_chance": 0.2,
+    "posterior_interosseous_artery_damage_chance": 0.5,
+    "cephalic_vein_damage_chance": 0.1,
+    "basilic_vein_damage_chance": 0.1,
+    "median_cubital_vein_damage_chance": 0.1,
+    "median_antebrachial_vein_damage_chance": 0.1,
+    "radial_veins_damage_chance": 0.8,
+    "ulnar_veins_damage_chance": 0.2,
+    "anterior_interosseous_vein_damage_chance": 0.2,
+    "posterior_interosseous_vein_damage_chance": 0.6,
+    "median_nerve_damage_chance": 0.1,
+    "ulnar_nerve_damage_chance": 0.2,
+    "radial_nerve_damage_chance": 0.1,
+    "notes": "The location of the damage at 0.36, combined with the crack in the radius bone, increases the risk of damage to the radial veins and posterior interosseous vein. The top and bottom angles suggest a possible direct trauma, which may also affect the posterior interosseous artery."
+}
