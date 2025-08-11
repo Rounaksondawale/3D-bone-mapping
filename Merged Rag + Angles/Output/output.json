@@ -1,0 +1,18 @@
+{
+    "radial_artery_damage_chance": 0.1,
+    "ulnar_artery_damage_chance": 0.5,
+    "anterior_interosseous_artery_damage_chance": 0.6,
+    "posterior_interosseous_artery_damage_chance": 0.7,
+    "cephalic_vein_damage_chance": 0.0,
+    "basilic_vein_damage_chance": 0.0,
+    "median_cubital_vein_damage_chance": 0.0,
+    "median_antebrachial_vein_damage_chance": 0.0,
+    "radial_veins_damage_chance": 0.0,
+    "ulnar_veins_damage_chance": 0.1,
+    "anterior_interosseous_vein_damage_chance": 0.2,
+    "posterior_interosseous_vein_damage_chance": 0.8,
+    "median_nerve_damage_chance": 0.0,
+    "ulnar_nerve_damage_chance": 0.8,
+    "radial_nerve_damage_chance": 0.0,
+    "notes": "The ulnar artery and anterior interosseous artery are at higher risk due to their medial location and proximity to the affected ulna bone. The posterior interosseous vein is also at high risk due to its posterior location and vulnerability to direct trauma. The ulnar nerve is also at high risk due to its medial location and vulnerability to medial forearm injuries."
+}
